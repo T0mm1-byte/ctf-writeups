@@ -1,0 +1,5 @@
+services:
+  never-skip-class-nor-squaring:
+    image: anssi/fcsc2022-hardware-never-skip-class-nor-squaring:latest
+    ports:
+      - "4000:4000"
