@@ -15,11 +15,12 @@ In the third case I don't even bother to try it, there's no fun if I can't solve
 To better organize this repo I made a list of the challenges that can be found here. They are sorted by type and difficulty.
 
 The types are:
-- Side Channel:retrieve the flag or a crypto key from a set of measurments.
-- Digital signals/Protocols: analyzing digital signals and protocols.
-- Firmware Reversing: reversing bare-metal firmware or embedded linux.
-- RF: analyzing analogical/RF signals.
-- HDL/PLC/PCB Reversing: reversing HDL/PLC languages, PCBs and electronic circuits.
+- Side Channel: retrieve the flag or a crypto key from a set of measurments.
+- Fault Injection: get the flag compromising the execution of something secure.
+- Digital signals/Protocols: analyze digital signals and protocols.
+- Firmware Reversing: reverse bare-metal firmware or embedded linux.
+- RF: analyze analogical/RF signals.
+- HDL/PLC/PCB Reversing: reverse HDL/PLC languages, PCBs and electronic circuits.
 
 Note that one challenge may have attributes of more types. In that case I will decide where to put it based on what I think is the dominant type.
 
@@ -45,6 +46,9 @@ Note that the difficulty level is chosen only by myself so it may differ from th
 | [Myster Mask](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Myster%20Mask) | Side Channel | Medium |
 | [Connaitre Ses Tables 2](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Connaitre%20Des%20Table%202) | Side Channel | Medium |
 | [SCHaiku](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/SCHaiku) | Side Channel | Hard |
+| [Never Skip Class Nor Multiplication](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Never%20Skip%20Class%20Nor%20Multiplication) | Fault Injection | Easy |
+| [Un Truc Qui Cloche](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Un%20Truc%20Qui%20Cloche) | Fault Injection | Easy |
+| [Never Skip Class Nor Squaring](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Never%20Skip%20Class%20Nor%20Squaring) | Fault Injection | Easy |
 | [An4lyz3_1t](https://github.com/T0mm1-byte/ctf-writeups/tree/main/ACSC/An4lyz3_1t) | Logic Signals/Protocols | Very Easy |
 | [Debug](https://github.com/T0mm1-byte/ctf-writeups/tree/main/HackTheBox/Debug) | Logic Signals/Protocols | Very Easy |
 | [Debugging Interface](https://github.com/T0mm1-byte/ctf-writeups/tree/main/HackTheBox/Debugging%20Interface) | Logic Signals/Protocols | Very Easy |
