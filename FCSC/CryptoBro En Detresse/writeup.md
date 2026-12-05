@@ -20,7 +20,7 @@ As said in the description, the challenge is made of 10000 .npy files and each o
 
 ## Solution
 
-Since it was very likely that the wallet checks a digit at the time my idea was to visualize a trace for each first digit and see if there were some differences between a trace and the other nine. To do so I wrote a python script.
+Since it was very likely that the wallet checks a digit at a time my idea was to visualize a trace for each first digit and see if there were some differences between a trace and the other nine. To do so I wrote a python script.
 
 ```python
 import numpy as np
@@ -51,7 +51,7 @@ In any other x001 there is only the incorrect sequence while in 9001 there is a 
 
 <img width="1193" height="496" alt="Screenshot From 2026-10-09 00-44-57" src="https://github.com/user-attachments/assets/8ccbac4b-0419-4ac3-b36b-4a8395df5a42" />
 
-To generalize the method to N digits I wrote a script that bruteforce a digit at a time and recognize the different one by the position on the time axis of the peaks over 0.4 since a correct pattern pushes the peaks on the right.
+To generalize the method to N digits I wrote a script that bruteforces a digit at a time and recognizes the different one by the position on the time axis of the peaks over 0.4 since a correct pattern pushes the peaks on the right.
 
 ```python
 import numpy as np

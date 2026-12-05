@@ -12,7 +12,7 @@ We accessed the embedded device's asynchronous serial debugging interface while 
 
 ## Overview
 
-This challenge is composed by a .sal file.
+This challenge is composed of a .sal file.
 
 ## Solution
 

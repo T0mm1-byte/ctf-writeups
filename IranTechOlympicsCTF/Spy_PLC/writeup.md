@@ -14,11 +14,11 @@ Note: Find the spy PLC message and wrap with ASIS{}!
 
 ## Overview
 
-This challenge is composed by a .st file. In this context that means a structured text file, a format used for PLC.
+This challenge is composed of a .st file. In this context that means a structured text file, a format used for PLC.
 
 ## Solution
 
-I opened the file with a text editor and analysed the code. There are 32 cases for 4 different parameters: temperature, humidity, pressure and gas. At each step a new case for each parameter is taken and used to create new variables (Tz, Hz, Pz and Gz). This new variables are used to determined the boolean values of other 8 variables. Since these last 8 variables are boolean, exactly 8 and the last point of each iteration (they aren't used in any other part of the program) I deduced they are bits: each iteration produces a byte of the flag. I wrote a script in python to emulate the .st process and I discovered that they are in fact bits in little endian. So I slightly modified the script to get the flag.
+I opened the file with a text editor and analysed the code. There are 32 cases for 4 different parameters: temperature, humidity, pressure and gas. At each step a new case for each parameter is taken and used to create new variables (Tz, Hz, Pz and Gz). These new variables are used to determine the boolean values of other 8 variables. Since these last 8 variables are boolean, exactly 8 and computed at the end of each iteration (they aren't used in any other part of the program) I deduced they are bits: each iteration produces a byte of the flag. I wrote a script in python to emulate the .st process and I discovered that they are in fact bits in little endian. So I slightly modified the script to get the flag.
 
 ```python
 temp_cases = [180, 180, 1300, 1300, 1300, 180, 900, 1300,

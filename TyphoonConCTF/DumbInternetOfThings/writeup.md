@@ -15,11 +15,11 @@ Flag structure: S3D{...}
 
 ## Overview
 
-The challenge is composed by a .bin file, the dump of a firmware.
+The challenge is composed of a .bin file, the dump of a firmware.
 
 ## Solution
 
-The first thing I did was using "binwalk -e --term dump.bin" to extract the squashfs file system. Searching for some custom binaries in /usr/bin I foundrunProcess. I opened it in IDA and started analyzing it. The flow is pretty simple: it uses the mbedtls functions to establish an ssl connection to a server, sends a request to it, attends a response and then ends. To get the flag I tried to do the same. I identified when the device sends the request:
+The first thing I did was using "binwalk -e --term dump.bin" to extract the squashfs file system. Searching for some custom binaries in /usr/bin I found runProcess. I opened it in IDA and started analyzing it. The flow is pretty simple: it uses the mbedtls functions to establish an ssl connection to a server, sends a request to it, waits for a response and then ends. To get the flag I tried to do the same. I identified when the device sends the request:
 
 <img width="688" height="568" alt="Screenshot 2026-05-18 215802" src="https://github.com/user-attachments/assets/9a12e81e-35e0-48cb-a4e8-671e6ef5de4f" />
 

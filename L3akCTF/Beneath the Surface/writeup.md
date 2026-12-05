@@ -12,7 +12,7 @@ On the surface, this signal is nothing but meaningless noise — a mere whisper 
 
 ## Overview
 
-This challenge is composed by a .wav file.
+This challenge is composed of a .wav file.
 
 ## Solution
 
@@ -21,7 +21,7 @@ I started by opening the file with Audacity to look at the spectrum.
 <img width="729" height="666" alt="Screenshot 2025-11-20 115407" src="https://github.com/user-attachments/assets/2360ba74-23de-49df-a0f2-7a6b0535215a" />
 
 There are 4 peaks at 299Hz, 449Hz, 1449Hz and 2279Hz.
-Looking at the spectrogram I sea that only 1449Hz and 2279Hz are really part of the signal
+Looking at the spectrogram I saw that only 1449Hz and 2279Hz are really part of the signal
 
 <img width="1905" height="426" alt="Screenshot 2025-11-20 115433" src="https://github.com/user-attachments/assets/15958e55-ad37-411b-80cd-8824bb8c4149" />
 

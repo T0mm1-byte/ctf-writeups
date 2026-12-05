@@ -12,11 +12,11 @@ Our field agent cannot access the enemy base due to the password-protected inter
 
 ## Overview
 
-This challenge is composed by a .logicdata file and a .jpeg that shows a led display with 2x16 regions of 5x8 pixels and a PCF8574T I2C extender.
+This challenge is composed of a .logicdata file and a .jpeg that shows a led display with 2x16 regions of 5x8 pixels and a PCF8574T I2C extender.
 
 ## Solution
 
-I started reading the datasheet of both the display and the extender. I found out that the display as a map where each char rapresentation is linked to its ascii encoding (for example, if I want to write an 'A' in the display I have to send a 0x41 to it) but the particular thing is how it takes the bytes. 
+I started reading the datasheet of both the display and the extender. I found out that the display has a map where each char representation is linked to its ascii encoding (for example, if I want to write an 'A' in the display I have to send a 0x41 to it) but the particular thing is how it takes the bytes. 
 
 <img width="849" height="894" alt="Screenshot 2026-06-01 190042" src="https://github.com/user-attachments/assets/f230b641-5ed4-4ea4-a4d5-5d37b763555c" />
 
@@ -26,7 +26,7 @@ I started reading the datasheet of both the display and the extender. I found ou
 
 <img width="1412" height="647" alt="Screenshot 2026-06-02 162624" src="https://github.com/user-attachments/assets/e8b14cb3-a827-4dd7-97bc-ea4ad1e47bad" />
 
-The extender has 8 GPIO pins that are used to write the data but the four least significant of them are used as control signals and not to transmit data. That means that to write a byte the extender must send two bytes and in each of them the four most significant bits are the nibble of the real byte. For example, to send "0x41" the extender will send "0x4X" and "0x1X". Actually to transmit a single nibble it's necessary to transmit three byte: "0xX9", "0xXD" and "0xX9". The bit that changes between 0xD and 0x9 is the EN bit and it should go from low to high to low again. The four lower bits are RS = 1 (the extender is sending a data, not a command), RW = 0 (write operation), EN (0 and 1 as explained before) and BL = 1 (4 bit mode, each byte transmitted contains 4 bit of data). This explain why 0x9 and 0xD as lower nibble in each transmitted byte. So what I expected was that, for example, the sequence 0x49 0x4D 0x49 0x19 0x1D 0x19 = "A". I opened the .logicfile with saleae 1.x.y (the old version) and applied its embedded I2C analyzer to see the bytes.
+The extender has 8 GPIO pins that are used to write the data but the four least significant of them are used as control signals and not to transmit data. That means that to write a byte the extender must send two bytes and in each of them the four most significant bits are the nibble of the real byte. For example, to send "0x41" the extender will send "0x4X" and "0x1X". Actually to transmit a single nibble it's necessary to transmit three bytes: "0xX9", "0xXD" and "0xX9". The bit that changes between 0xD and 0x9 is the EN bit and it should go from low to high to low again. The four lower bits are RS = 1 (the extender is sending a data, not a command), RW = 0 (write operation), EN (0 and 1 as explained before) and BL = 1 (4 bit mode, each byte transmitted contains 4 bit of data). This explains why 0x9 and 0xD as lower nibble in each transmitted byte. So what I expected was that, for example, the sequence 0x49 0x4D 0x49 0x19 0x1D 0x19 = "A". I opened the .logicdata file with saleae 1.x.y (the old version) and applied its embedded I2C analyzer to see the bytes.
 
 <img width="1608" height="549" alt="Screenshot 2026-06-02 172059" src="https://github.com/user-attachments/assets/966db3d2-a126-47e6-a0a8-a227e2e27e80" />
 

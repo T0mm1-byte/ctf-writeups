@@ -13,7 +13,7 @@ Your objective is is to decode the signal and uncover the hidden message.
 
 ## Overview
 
-This challenge is composed by a .sal file. 
+This challenge is composed of a .sal file. 
 
 ## Solution
 

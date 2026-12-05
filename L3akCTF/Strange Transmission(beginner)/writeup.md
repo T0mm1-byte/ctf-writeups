@@ -12,12 +12,12 @@ I received this strange transmission and I'm not sure what to make of it! Weird 
 
 ## Overview
 
-This challenge is composed by a .wav file.
+This challenge is composed of a .wav file.
 
 ## Solution
 
 I started by analyzing the spectrum with Audacity.
-I saw one peak at 1003Hz. Using just one frequence it may be morse code:
+I saw one peak at 1003Hz. Using just one frequency it may be morse code:
 
 <img width="751" height="705" alt="Screenshot 2025-11-17 173659" src="https://github.com/user-attachments/assets/f4708fd9-9d9e-4dce-aae3-029e27f5fffc" />
 
@@ -25,7 +25,7 @@ Then I looked at the spectrogram. There are two regions: the first one is just a
 
 <img width="1900" height="571" alt="Screenshot 2025-11-17 173729" src="https://github.com/user-attachments/assets/9347f4a2-aff9-4084-98e8-22b2610544b5" />
 
-I zoomed int the second area saw the final part of the flag.
+I zoomed into the second area and saw the final part of the flag.
 
 <img width="1202" height="255" alt="Screenshot 2025-11-17 173425" src="https://github.com/user-attachments/assets/4d0ebc95-4441-4f2d-9fe3-5fff4c73a502" />
 

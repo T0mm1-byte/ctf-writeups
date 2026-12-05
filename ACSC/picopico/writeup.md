@@ -12,7 +12,7 @@ Security personnel in our company have spotted a suspicious USB flash drive. The
 
 ## Overview
 
-This challenge is composed by a .bin file.
+This challenge is composed of a .bin file.
 
 ## Solution
 
@@ -63,7 +63,7 @@ S.release_all()
 time.sleep(0xFFFFFFFF)
 ```
 
-This code verifies that the first 4 bytes of non volatile memory (nvm) are equal to w, then extracts the next 86 bytes, splits them in two blocks of 43 bytes each and xors them to get a cmd instruction. Then it opens the cmd and executes the instruction.
+This code verifies that the first 4 bytes of non-volatile memory (nvm) are equal to w, then extracts the next 86 bytes, splits them in two blocks of 43 bytes each and xors them to get a cmd instruction. Then it opens the cmd and executes the instruction.
 The nvm is somewhere in firmware.bin. To find the offset I used hexdump -C firmware.bin | grep "10 53 7f 2b". The bytes I searched for with grep are those of w, that means they are the starting point of nvm.
 
 <img width="953" height="22" alt="Screenshot 2026-03-12 111151" src="https://github.com/user-attachments/assets/721377c5-3e89-45fa-850f-8ad28b96e81e" />
