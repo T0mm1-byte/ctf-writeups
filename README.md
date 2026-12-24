@@ -48,6 +48,7 @@ Note that the difficulty level is chosen only by myself so it may differ from th
 | [Never Skip Class Nor Multiplication](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Never%20Skip%20Class%20Nor%20Multiplication) | Fault Injection | Easy |
 | [Un Truc Qui Cloche](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Un%20Truc%20Qui%20Cloche) | Fault Injection | Easy |
 | [Never Skip Class Nor Squaring](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Never%20Skip%20Class%20Nor%20Squaring) | Fault Injection | Easy |
+| [Secure Green Server](https://github.com/T0mm1-byte/ctf-writeups/tree/main/FCSC/Secure%20Green%20Server) | Fault Injection | Medium |
 | [An4lyz3_1t](https://github.com/T0mm1-byte/ctf-writeups/tree/main/ACSC/An4lyz3_1t) | Logic Signals/Protocols | Very Easy |
 | [Debug](https://github.com/T0mm1-byte/ctf-writeups/tree/main/HackTheBox/Debug) | Logic Signals/Protocols | Very Easy |
 | [Debugging Interface](https://github.com/T0mm1-byte/ctf-writeups/tree/main/HackTheBox/Debugging%20Interface) | Logic Signals/Protocols | Very Easy |
